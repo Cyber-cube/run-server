@@ -7,7 +7,7 @@ function ServerStatus() {
   useEffect(() => {
     async function fetchStatus() {
       console.log("Heheh")
-      const response = await fetch('http://127.0.0.1:8080/api/status')
+      const response = await fetch('https://ejesrqpx-express-run-server-backend.apps-6.websson.cloud/api/status')
       console.log("Meow 67")
       if (!response.ok) {
         throw new Error(`${response.status}`)

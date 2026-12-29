@@ -5,7 +5,7 @@ function StartServer() {
 
   async function start() {
     setStarted(false)
-    const response = await fetch('http://localhost:8080/api/launch', {
+    const response = await fetch('https://ejesrqpx-express-run-server-backend.apps-6.websson.cloud/api/launch', {
       method: "POST"
     }) 
     const data = await response.json()
